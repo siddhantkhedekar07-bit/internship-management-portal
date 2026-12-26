@@ -1,0 +1,42 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F4F7FB;
+    color: #333333;
+}
+
+
+header {
+    text-align: center;
+}
+
+h1 {
+    color: #0074d0;
+}
+
+nav {
+    text-align: center;
+}
+
+nav a {
+    text-decoration: none;  
+    color: #111;
+    padding: 8px 12px;      
+}
+
+nav a:hover{
+    background-color: #0074d0;
+    color: rgb(255, 246, 246);
+}
+
+div {
+    background-color: white;
+    padding: 10px 20px;     
+    margin-bottom: 20px;     
+    border-radius: 10px;      
+}
+
+#intern{
+    text-decoration: none;
+}
+
