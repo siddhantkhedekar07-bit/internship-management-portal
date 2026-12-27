@@ -1,13 +1,14 @@
 
 body {
     font-family: Arial, sans-serif;
-    background-color: #F4F7FB;
-    color: #333333;
+    background-color: #cfdeee;
+    color:#333333;
 }
-
 
 header {
     text-align: center;
+    background-color: white;
+border-radius: 8px;
 }
 
 h1 {
@@ -36,7 +37,100 @@ div {
     border-radius: 10px;      
 }
 
+
+
+footer {
+   text-align: center;
+   border-top:1px solid #ccc;
+   padding-top: 10px;
+}
+
+footer a{
+    color: #0074d0;
+    margin: 0 10px;
+}
 #intern{
     text-decoration: none;
 }
 
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+td ,th{
+border: 1px solid #ccc;
+padding: 10px;
+}
+
+th{
+    background-color: #0074d0;
+    color: white;
+}
+
+tr:hover td {
+    background-color: #e6f2fb;
+}
+
+
+form {
+    max-width: 500px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="date"],
+select,
+textarea {
+
+display: block;
+width: 100%;
+box-sizing: border-box;
+padding: 8px;
+margin-top: 5px;
+border: 1px solid #ccc;
+border-radius: 6px;
+}
+
+input[type = "submit"],
+button{
+
+    background-color: #0074d0 ;
+    border: none;
+    color: white;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+.cards{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    background-color: transparent;
+    padding: 0;
+}
+
+.cards div{
+    flex: 1;
+    text-align: center;
+    border: 1px solid #ccc;
+}
+
+details {
+    background-color: white;
+    padding: 12px 16px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+}
+
+summary{
+    cursor: pointer;
+    font-weight: bold;
+}
