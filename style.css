@@ -3,6 +3,9 @@ body {
     font-family: Arial, sans-serif;
     background-color: #cfdeee;
     color:#333333;
+     max-width: 1000px;
+    margin: 0 auto;
+    padding: 15px;
 }
 
 header {
